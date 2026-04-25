@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mapa con Pines</title>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+    }
+    h2 {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin: 0;
+    }
+    #instruccion {
+      text-align: center;
+      padding: 10px;
+      background: #3498db;
+      color: white;
+      font-size: 16px;
+    }
+    #mapa {
+      width: 100%;
+      height: 85vh;
+    }
+    #contador {
+      text-align: center;
+      padding: 8px;
+      background: #27ae60;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+ 
+  <div id="instruccion">📍 Haz clic en cualquier punto del mapa para colocar un pin</div>
+  <div id="mapa"></div>
+  <div id="contador">Pines colocados: 0</div>
+
+  <script src="app.js"></script>
+</body>
+</html>
